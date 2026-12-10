@@ -7,7 +7,17 @@
 
 **Building software across the stack — from systems and AI infrastructure to production web and mobile applications.**
 
-[![committers.top badge](https://user-badge.committers.top/ghana_private/1mos-droid.svg)](https://user-badge.committers.top/ghana_private/1mos-droid)
+<table align="center">
+<tr>
+<th>Ghana · Public contributions</th>
+<th>Ghana · Public commits</th>
+</tr>
+<tr>
+<td align="center"><a href="https://committers.top/ghana_public"><img src="https://user-badge.committers.top/ghana_public/1mos-droid.svg" alt="Committers.top Ghana public contributions rank" /></a></td>
+<td align="center"><a href="https://committers.top/ghana"><img src="https://user-badge.committers.top/ghana/1mos-droid.svg" alt="Committers.top Ghana public commits rank" /></a></td>
+</tr>
+</table>
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-6f42c1?style=for-the-badge&logo=react&logoColor=white)](https://damise-1free.web.app)
 [![Email](https://img.shields.io/badge/Email-Get%20In%20Touch-blue?style=for-the-badge&logo=gmail&logoColor=white)](mailto:isemuk8@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-1mos--droid-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/1mos-droid)
